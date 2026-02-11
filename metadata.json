@@ -1,0 +1,8 @@
+{
+  "name": "ReelBite",
+  "description": "A TikTok-style food delivery app where you can order directly from food reels.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
